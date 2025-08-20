@@ -1,0 +1,17 @@
+
+function factorial(n) {
+    let result = 1;
+    for (let i = 1; i <= n; i++) {
+        result *= i;
+    }
+    return result;
+}
+
+
+function isEven(num) {
+    return num % 2 === 0 ? "Even" : "Odd";
+}
+
+
+console.log("Factorial of 5:", factorial(5));
+console.log("7 is:", isEven(7));
